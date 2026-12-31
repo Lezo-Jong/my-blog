@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "게시판 앱을 Docker로 묶기: Dockerfile, Compose, nginx 리버스 프록시"
-date: 2026-12-31 10:00:00 +0900
+date: 2026-12-31 09:30:00 +0900
 categories: [git]
 tags: [docker, docker-compose, nginx, spring-boot, nextjs, mysql, aws]
 mermaid: true
